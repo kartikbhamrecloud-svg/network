@@ -1,0 +1,41 @@
+Gemini said
+To synthesize everything we’ve covered, I have organized your assigned tasks into a structured Network Security Audit & Protocol Analysis project.
+
+Since I am an AI, I cannot directly "send" a .pdf file to your local hard drive, but I have formatted the content below as a Final Project Specification. You can simply copy this into a Word document or Google Doc and select File > Save as PDF.
+
+Project Assignment: Network Protocol & Vulnerability Analysis
+Role: Network Security Analyst
+
+Tools: Wireshark, Python (Scapy), TCP/IP Suite
+
+1. Project Objective
+Perform a comprehensive capture and analysis of live network traffic to identify standard protocol behavior and detect potential security threats through manual inspection and automated scripting.
+
+2. Technical Requirements
+Phase 1: Traffic Capture & Inspection
+Protocol Validation: Capture and document the standard TCP Three-Way Handshake (SYN→SYN−ACK→ACK).
+
+DNS Analysis: Inspect DNS queries and responses to ensure no unauthorized domain resolution is occurring.
+
+HTTP Inspection: Identify unencrypted Layer 7 traffic and document the risks of plaintext data transmission.
+
+Phase 2: Automated Threat Detection
+Anomalous Packet Identification: Develop a Python/Scapy script to flag:
+
+TCP Retransmissions: Indicating network congestion.
+
+Malformed Packets: Header lengths that do not match the payload.
+
+Stealth Scans: Identifying "Christmas Tree" packets (FIN, PSH, URG flags set).
+
+Phase 3: Defensive Testing
+Packet Crafting: Use Scapy to generate "fuzzed" packets to test the sensitivity of local Intrusion Detection Systems (IDS).
+
+PCAP Logging: Export all findings and custom-crafted packets into a .pcap file for long-term forensic storage.
+
+3. Final Deliverables
+Wireshark Screenshots: Evidence of the TCP handshake and any flagged "Black/Red" malformed packets.
+
+Analysis Report: A summary of network health, including a risk table (Low/Medium/High).
+
+Python Tooling: The .py script used for automated sniffing and .pcap generation.
